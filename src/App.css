@@ -1,0 +1,20 @@
+.stat-card{
+  padding: 10px 20px;
+  background-color: #ADD8E6;
+  /* controls rounded edges */
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 5px 5px 5px;
+  
+
+
+
+}
+
+.stats-container
+{
+   display: flex;
+   gap: 0.2px;
+   justify-content: center;
+
+}
